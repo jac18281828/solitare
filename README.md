@@ -66,3 +66,8 @@ Start steps:
 4. Open `http://127.0.0.1:8080`.
 
 Deploy notes: [docs/DEPLOY.md](docs/DEPLOY.md).
+
+## License
+
+MIT, covering the code and the art in `src/resources/` and `docs/media/`.
+See [LICENSE](LICENSE).
